@@ -1,7 +1,7 @@
 plugins {
     base
-    id("com.diffplug.spotless") version "8.10.0"
-    id("com.github.spotbugs") version "6.5.11" apply false
+    id("com.diffplug.spotless") version "8.12.0"
+    id("com.github.spotbugs") version "6.5.15" apply false
 }
 
 repositories {
